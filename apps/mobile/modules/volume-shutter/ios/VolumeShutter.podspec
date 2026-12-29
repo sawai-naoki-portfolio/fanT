@@ -4,7 +4,7 @@ Pod::Spec.new do |s|
   s.summary        = 'Takes a photo with the volume buttons (CAM-03).'
   s.description    = 'Reports hardware capture button presses through AVCaptureEventInteraction.'
   s.author         = 'fanT'
-  s.homepage       = 'https://github.com/dorachan121/fanT'
+  s.homepage       = 'https://github.com/sawai-naoki-portfolio/fanT'
   s.license        = { :type => 'UNLICENSED' }
   s.platforms      = { :ios => '15.1' }
   s.source         = { :git => '' }
